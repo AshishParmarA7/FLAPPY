@@ -1,0 +1,6 @@
+{
+  "name": "Cyber Flap",
+  "description": "An intricate cyberpunk flappy bird game featuring a biomechanical cyber-bird navigating neon-green energy conduits across a glowing rain-slicked metropolis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
